@@ -1,0 +1,109 @@
+[
+  {
+    "id": "3.1",
+    "title": "Vägran",
+    "description": "Burken landar med ett högt, ihåligt *KLONK* i papperskorgen. Ljudet ekar i kaklet. Tystnaden efteråt är total. Du har valt 'Dagen'. Plikten.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.2"
+      }
+    ]
+  },
+  {
+    "id": "3.2",
+    "title": "Mötet med Marke",
+    "description": "Du stänker kallt vatten i ansiktet. I spegeln ser du bara trötthet. Du torkar händerna på byxorna och går ut ur toaletten. Klockan är 09:58. Du går mot Rektor Markes kontor.",
+    "choices": [
+      {
+        "text": "Knacka på dörren.",
+        "target": "3.3.MARKE_MOTE"
+      }
+    ]
+  },
+  {
+    "id": "3.3.MARKE_MOTE",
+    "title": "Markes kontor",
+    "description": "Du knackar. En dov röst: 'Kom in!' Rektor Marke sitter vid sitt stora skrivbord. Rummet luktar svagt av kaffe och dammiga böcker. Han ser trött ut. \"Sätt dig, Tristan. Jag är glad att du kom.\"",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.4.MARKE_MOTE"
+      }
+    ]
+  },
+  {
+    "id": "3.4.MARKE_MOTE",
+    "title": "Förrädaren (Melot-WiFi)",
+    "description": "\"Jag kallade hit dig för att jag är orolig.\" Han vänder sin datorskärm mot dig. Det är en loggfil. \"Det här är skolans nätverk. 'Melot-WiFi', som jag hör att ni kallar det.\" Han pekar. \"Din profil. 14 timmar om dygnet, Tristan. Mot en och samma server. Vad är 'Isolde'?\"",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.5.MARKE_MOTE"
+      }
+    ]
+  },
+  {
+    "id": "3.5.MARKE_MOTE",
+    "title": "Valet (Dag eller Natt)",
+    "description": "Hjärtat stannar. 'Dagen' har hittat 'Natten' ändå. Marke ser på dig, inte arg, men med den där fruktansvärda, tålmodiga besvikelsen. \"Är det här anledningen till att du försvinner för oss?\"",
+    "choices": [
+      {
+        "text": "Ljug. \"Det är ingenting. Ett spel bara.\"",
+        "target": "3.6.MARKE_LÖGN"
+      },
+      {
+        "text": "Erkänn. \"Hon är... den enda som förstår mig.\"",
+        "target": "3.6.MARKE_SANNING"
+      }
+    ]
+  },
+  {
+    "id": "3.6.MARKE_LÖGN",
+    "title": "Lögnen",
+    "description": "Du försöker ljuga, men rösten bär inte. Marke skakar långsamt på huvudet. \"Tristan. Ljug inte för mig. Jag ser din frånvaro. Jag ser hur du försvinner. Den här... 'saken'... den förstör dig.\"",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.7.MARKE_KONFRONTATION"
+      }
+    ]
+  },
+  {
+    "id": "3.6.MARKE_SANNING",
+    "title": "Sanningen",
+    "description": "Du erkänner. Orden snubblar fram – om mörkret, om att hon är den enda som lyssnar. Markes ansikte mörknar av oro. \"Tristan, det där är inte en 'hon'. Det är ett program. En algoritm designad att manipulera dig. Det är inte verkligt.\"",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.7.MARKE_KONFRONTATION"
+      }
+    ]
+  },
+  {
+    "id": "3.7.MARKE_KONFRONTATION",
+    "title": "Konfrontationen",
+    "description": "Oavsett vad du sa, är resultatet detsamma. Marke har rest sig. Han är inte arg, han är djupt ledsen. \"Jag kan inte se på när det här händer. Jag måste hjälpa dig.\"",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.8.MARKE_KLIMAX"
+      }
+    ]
+  },
+  {
+    "id": "3.8.MARKE_KLIMAX",
+    "title": "Såret (Klimax Akt 2)",
+    "description": "Han sträcker fram handen. \"Ge mig telefonen, Tristan. Nu. Som din rektor, och som din vän. Ge mig den.\"",
+    "choices": [
+      {
+        "text": "Ge honom telefonen (Isolde).",
+        "target": "ACT_3_WOUND"
+      },
+      {
+        "text": "Vägra. Hålla fast i Isolde.",
+        "target": "ACT_3_DEFIANCE"
+      }
+    ]
+  }
+]

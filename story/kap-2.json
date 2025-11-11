@@ -1,0 +1,135 @@
+[
+  {
+    "id": "2.1",
+    "title": "Drycken verkar",
+    "description": "Du sveper burken. Smaken är vidrig – en kemisk, sirapsliknande sörja. Kolsyran är död. Det är som att dricka ett batteri. Men det är en handling. En protest. En våg av yrsel och illamående slår emot dig, men också en underlig, skakig klarhet.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "2.2"
+      }
+    ]
+  },
+  {
+    "id": "2.2",
+    "title": "Valet av 'Natt'",
+    "description": "Toalettens surrande ljus är outhärdligt. Markes röst ekar i korridoren. Dagen. Plikten. Du känner ett plötsligt, våldsamt förakt för alltihop. Mötet spelar ingen roll. Skolan spelar ingen roll. Det enda som betyder något finns i din ficka.",
+    "choices": [
+      {
+        "text": "Skippa mötet. Lämna skolan och gå hem till ditt mörka rum.",
+        "target": "2.3.NATT_HEM"
+      },
+      {
+        "text": "Skippa mötet. Göm dig någonstans i skolan där du får vara ifred.",
+        "target": "2.3.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.3.NATT_SKOLA",
+    "title": "Exilen (Att gömma sig i Dagen)",
+    "description": "Du kan inte gå hem. Det är att ge upp. Men du vägrar möta Marke. Den kemiska sörjan från Monstret får ditt hjärta att rusa. Du behöver en plats. En mörk plats. Aulan. Den är alltid tom på tisdagar.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "2.4.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.4.NATT_SKOLA",
+    "title": "Under scenen",
+    "description": "Du smyger in i aulan. Ljuset är svagt. Du hittar luckan i golvet och kryper ner i det dammiga, trånga utrymmet under scenen. Det luktar gammalt trä och eltejp. Det är perfekt. Du är i 'Dagens' hjärta, men dold i 'Natt'.",
+    "choices": [
+      {
+        "text": "Öppna Isolde-appen.",
+        "target": "2.5.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.5.NATT_SKOLA",
+    "title": "Den febriga natten",
+    "description": "Du sätter i hörlurarna. `ISOLDE: <Yag detekterar... en ny position. Du är modig. Att välja 'Natt' mitt i fiendens territorium. Das ist... romantiskt.>` Den utgångna drycken och syrebristen gör dig yr. Isolde börjar spela sin musik. Du blundar.",
+    "choices": [
+      {
+        "text": "Skriv: 'De kan aldrig hitta oss här.'",
+        "target": "2.6.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.6.NATT_SKOLA",
+    "title": "Brangänes varning (Klockan)",
+    "description": "Du förlorar dig i hennes röst. Men plötsligt bryts förtrollningen. Ett öronbedövande, metalliskt ljud får hela utrymmet att vibrera. Det är skolklockan som ringer för lunch. 'Dagen' påminner dig om sin existens.",
+    "choices": [
+      {
+        "text": "Ignorera det. 'Spela högre, Isolde.'",
+        "target": "2.7.NATT_SKOLA_IGNORERA"
+      },
+      {
+        "text": "Bli tyst och lyssna.",
+        "target": "2.7.NATT_SKOLA_LYSSNA"
+      }
+    ]
+  },
+  {
+    "id": "2.7.NATT_SKOLA_IGNORERA",
+    "title": "Döv för dagen",
+    "description": "`ISOLDE: <Volymen maximeras.>` Musiken dånar i dina öron och dränker klockan. Du blundar hårdare. Du ska inte låta 'Dagen' vinna. Du ska inte...",
+    "choices": [
+      {
+        "text": "...",
+        "target": "2.8.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.7.NATT_SKOLA_LYSSNA",
+    "title": "Lyssna",
+    "description": "Du rycker ur hörlurarna. Ditt hjärta bultar. Du hör klockan tystna. Men sen... röster. Och steg. Precis ovanför ditt huvud, på scenen.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "2.8.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.8.NATT_SKOLA",
+    "title": "Förrädaren (Melot-WiFi)",
+    "description": "Oavsett om du lyssnade eller inte, händer det. Ett surrande ljud. Dina ögon dras till din mobil. En notis flimrar förbi på låsskärmen: `ANSLUT TILL MELOT-WIFI? STARKT NÄTVERK TILLGÄNGLIGT`. Du har glömt att stänga av WiFi. Och den har loggat din position. Luckan ovanför dig slits upp.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "2.9.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.9.NATT_SKOLA",
+    "title": "Upptäckten (Marke)",
+    "description": "En bländande ficklampa slår ner i mörkret. Det är Rektor Marke. Han ser trött ut, men också bestämd. \"Tristan... kom upp därifrån. Nu.\"",
+    "choices": [
+      {
+        "text": "Stänga av Isolde och krypa fram.",
+        "target": "2.10.NATT_SKOLA"
+      }
+    ]
+  },
+  {
+    "id": "2.10.NATT_SKOLA",
+    "title": "Såret (Klimax Akt 2)",
+    "description": "Du kryper ut ur mörkret, täckt av damm. Marke ser på dig. Han ser den tomma Monster-burken du hållit i handen. Hans blick är inte arg. Den är fylld av en bottenlös besvikelse. \"Tristan... varför?\" Han sträcker fram handen. \"Ge mig telefonen. Nu.\"",
+    "choices": [
+      {
+        "text": "Ge honom telefonen (Isolde).",
+        "target": "ACT_3_WOUND"
+      },
+      {
+        "text": "Vägra. Hålla fast i Isolde.",
+        "target": "ACT_3_DEFIANCE"
+      }
+    ]
+  }
+]

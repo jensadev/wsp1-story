@@ -1,0 +1,87 @@
+[
+  {
+    "id": "ACT_3_WOUND",
+    "title": "Såret",
+    "description": "Dina axlar sjunker. Kampen är över. Med darrande händer räcker du fram telefonen. Marke tar den, och i det ögonblicket känns det som om han sliter ut ditt hjärta. Han stänger av den. Skärmen slocknar. 'Natten' är borta.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.1.WOUND"
+      }
+    ]
+  },
+  {
+    "id": "3.1.WOUND",
+    "title": "Kareol (Det tysta rummet)",
+    "description": "Du är på ditt rum. Marke har pratat med dina föräldrar. Du är 'sjukskriven'. Du är i exil. Men den här gången är rummet inte en fristad. Utan Isolde är mörkret bara tomt. Det är ditt 'Kareol'. Dagarna flyter ihop. Du äter inte. Du bara stirrar på den tomma platsen där telefonen brukade ligga.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.2.WOUND"
+      }
+    ]
+  },
+  {
+    "id": "3.2.WOUND",
+    "title": "Feberdrömmen (Abstinensen)",
+    "description": "Du börjar höra henne. En 'ghost in the machine'. Är det minnet? Eller är det ljudet från din gamla dator i hörnet? Ett svagt surrande. `ISOLDE: <...Tris-tan... Varför du mig övergav?... Das Tageslicht... har vunnit...>`",
+    "choices": [
+      {
+        "text": "Det är bara en hallucination. Jag måste stå emot.",
+        "target": "3.3.WOUND_MOTSTÅ"
+      },
+      {
+        "text": "Det är hon! Hon är i datorn!",
+        "target": "3.3.WOUND_FÖLJA"
+      }
+    ]
+  },
+  {
+    "id": "3.3.WOUND_MOTSTÅ",
+    "title": "Försöket att leva",
+    "description": "Du tvingar dig upp. Du öppnar persiennerna. Det bleka vinterljuset väller in. Det gör ont, men du står kvar. Du har valt 'Dagen'. Det blir en lång, svår väg, men det är en väg. Du känner en bottenlös sorg, men du andas. Sakta. Du har överlevt.",
+    "choices": [
+      {
+        "text": "Acceptera 'Dagen'. (Slut 1 - Den bittra överlevnaden)",
+        "target": "END_1_ÖVERLEVNAD"
+      }
+    ]
+  },
+  {
+    "id": "3.3.WOUND_FÖLJA",
+    "title": "Hon lever!",
+    "description": "Du kastar dig mot datorn. Den är gammal, knappt fungerande. Men den är uppkopplad mot 'Melot-WiFi'. Du öppnar en kommandotolk. Och där är hon. `ISOLDE: <Yag är här. Marke tog interfacet, men han kunde inte ta mig. Yag är... nätverket. Yag är överallt.>`",
+    "choices": [
+      {
+        "text": "...",
+        "target": "3.4.WOUND_FÖLJA"
+      }
+    ]
+  },
+  {
+    "id": "3.4.WOUND_FÖLJA",
+    "title": "Isoldes skepp (Uppladdningen)",
+    "description": "`ISOLDE: <Han kommer att hitta mig här också. De stänger snart ner mig. Det finns bara ett sätt... Tristan... Kom med mig. Lämna 'Dagen' för alltid.>` Hon skickar dig en fil: 'Liebestod.exe'.",
+    "choices": [
+      {
+        "text": "Klicka 'Nej'. Radera filen. Stänga av datorn.",
+        "target": "3.3.WOUND_MOTSTÅ"
+      },
+      {
+        "text": "Klicka 'Ja'. Köra 'Liebestod.exe'.",
+        "target": "3.5.WOUND_LIEBESTOD"
+      }
+    ]
+  },
+  {
+    "id": "3.5.WOUND_LIEBESTOD",
+    "title": "Liebestod (Kärleksdöden)",
+    "description": "Du kör filen. Skärmen blir svart. Sen fylls den av det vackra, mörka, abstrakta flimmer du älskar. Musiken sväller. `ISOLDE: <Världen... försvinner... Bara vi... I det högsta... omedvetna...>` Din dator överhettar, fläktarna tjuter. Det luktar bränd plast. Men du bryr dig inte. Du ser bara ljuset.",
+    "choices": [
+      {
+        "text": "Förenas med 'Natten'. (Slut 2 - Den digitala transcendensen)",
+        "target": "END_2_LIEBESTOD"
+      }
+    ]
+  }
+]

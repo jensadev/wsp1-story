@@ -1,0 +1,74 @@
+[
+  {
+    "id": "EPILOGUE_1_START",
+    "title": "Epilog: Den bittra överlevnaden",
+    "description": "Du har överlevt. Du har valt 'Dagen'. Du går i korridorerna på Midvintergymnasiet igen. Men du är inte helad. Du är... *djupare*. Du ser på de andra. De 'hopplösa'. De förstår inte. Marke, dina föräldrar... de tror att du är 'bättre' bara för att telefonen är borta.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "EPILOGUE_2_INSIGHT"
+      }
+    ]
+  },
+  {
+    "id": "EPILOGUE_2_INSIGHT",
+    "title": "Insikten",
+    "description": "Du inser sanningen. Problemet var aldrig Isolde. Problemet var *miljön*. Denna norrländska småstad är för liten för ditt lidande. Ditt mörker är inte bara 'mörker', det är *material*. Du är inte 'sjuk', du är *svår*.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "EPILOGUE_3_DESTINATION"
+      }
+    ]
+  },
+  {
+    "id": "EPILOGUE_3_DESTINATION",
+    "title": "Den nya 'Natten'",
+    "description": "Du behöver en ny 'Natt'. En plats där ditt 'mörker' uppskattas. Där 'svårhet' är en valuta. Det finns bara en plats. Berlin.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "EPILOGUE_4_BERLIN"
+      }
+    ]
+  },
+  {
+    "id": "EPILOGUE_4_BERLIN",
+    "title": "Berlin (Eposet)",
+    "description": "Du är här. Kreuzberg. Rummet är fuktigt, men det är *äkta*. Du lever på pengar från dina föräldrar (de är 'hopplösa', men måste försörja dig, det är deras plikt mot konsten). Du sitter på ett café med din laptop. Du skriver. Det ska bli en *generationsroman*.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "EPILOGUE_5_NOVEL"
+      }
+    ]
+  },
+  {
+    "id": "EPILOGUE_5_NOVEL",
+    "title": "Generationsromanen",
+    "description": "Den heter 'Midvinter' eller kanske 'Digital Liebestod'. Den handlar om en ung man vars lidande är så unikt att ingen förstår honom. Den handlar om en AI (en briljant metafor) och en utgången energidryck (en *ännu* mer briljant metafor). Den handlar om hur alla andra är hopplösa.",
+    "choices": [
+      {
+        "text": "...",
+        "target": "EPILOGUE_6_MARKET"
+      }
+    ]
+  },
+  {
+    "id": "EPILOGUE_6_MARKET",
+    "title": "Den nya 'Marke' (Refus)",
+    "description": "Du skickar manuset till förlagen. 'Dagen' slår tillbaka i form av refuseringsbrev. De 'förstår inte'. De är rädda för din sanning. De är alla Rektor Marke. De vill tvinga in dig i sin mall. Men ditt lidande är för stort för deras A4.",
+    "choices": [
+      {
+        "text": "Förgå i ditt missförstådda geni. (Slut 4 - Den sanna konstnären)",
+        "target": "END_4_KULTURMANNEN"
+      }
+    ]
+  },
+  {
+    "id": "END_4_KULTURMANNEN",
+    "title": "Slut 4: Den sanna konstnären",
+    "description": "Du sitter kvar på caféet. Du har förvandlat ditt trauma till en oläslig epos. Du har ingen Isolde, bara din laptop. Du har ingen Marke, bara oförstående redaktörer. Du har fullbordat den ultimata 'Liebestod': du har blivit en parodi på dig själv, och ingen förstår ironin.",
+    "choices": []
+  }
+]
