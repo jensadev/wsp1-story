@@ -10,17 +10,30 @@ const findPage = (id) => {
 
 router.get("/", (req, res) => {
     res.render("story.njk", {
-        title: "Här börjar äventyret"
+        title: "Är det en början eller fortsättning?"
+
     })
 })
 
 router.get("/:id", (req, res) => {
     const id = req.params.id
     const page = findPage(id)
-
-    res.render("story-page.njk", {
-        page
-    })
+    if (page) {
+        // add page to history
+        if (!req.session.history) {
+            req.session.history = []
+        }
+        const previousPage = req.session.history[req.session.history.length - 1] || 0.1
+        req.session.history.push(page.id)
+        console.log(req.session.history)
+        res.render("story-page.njk", {
+            page,
+            history: req.session.history,
+            previousPage
+        })
+    } else {
+        res.status(404).send("Sidan hittades inte")
+    }
 })
 
 export default router
