@@ -7,4 +7,8 @@ router.get("/", (req, res) => {
     })
 })
 
+router.get("/about", (req, res) => {
+    res.send("Detta är ett skolarbete unt so weiter")
+})
+
 export default router

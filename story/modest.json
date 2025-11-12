@@ -1,0 +1,430 @@
+[
+  {
+    "id": 1,
+    "titel": "En dyster syn",
+    "description": "It is a melancholy object to those, who walk through this great town, or travel in the country, when they see the streets, the roads, and cabbin-doors crowded with beggars of the female sex, followed by three, four, or six children, all in rags, and importuning every passenger for an alms. These mothers, instead of being able to work for their honest livelihood, are forced to employ all their time in stroling to beg sustenance for their helpless infants who, as they grow up, either turn thieves for want of work, or leave their dear native country, to fight for the Pretender in Spain, or sell themselves to the Barbadoes.",
+    "choices": [
+      {
+        "target_id": 2,
+        "beskrivning": "Fortsätt..."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "titel": "Ett nationellt problem",
+    "description": "I think it is agreed by all parties, that this prodigious number of children in the arms, or on the backs, or at the heels of their mothers, and frequently of their fathers, is in the present deplorable state of the kingdom, a very great additional grievance; and therefore whoever could find out a fair, cheap and easy method of making these children sound and useful members of the commonwealth, would deserve so well of the publick, as to have his statue set up for a preserver of the nation.",
+    "choices": [
+      {
+        "target_id": 3,
+        "beskrivning": "Vem exakt är det författaren vill rikta in sig på?"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "titel": "Förslagets omfattning",
+    "description": "But my intention is very far from being confined to provide only for the children of professed beggars: it is of a much greater extent, and shall take in the whole number of infants at a certain age, who are born of parents in effect as little able to support them, as those who demand our charity in the streets.",
+    "choices": [
+      {
+        "target_id": 4,
+        "beskrivning": "Hur har han kommit fram till sin idé?"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "titel": "Tidigare beräkningar och egna tankar",
+    "description": "As to my own part, having turned my thoughts for many years upon this important subject, and maturely weighed the several schemes of our projectors, I have always found them grossly mistaken in their computation. It is true, a child just dropt from its dam, may be supported by her milk, for a solar year, with little other nourishment: at most not above the value of two shillings... and it is exactly at one year old that I propose to provide for them in such a manner, as, instead of being a charge upon their parents... they shall, on the contrary, contribute to the feeding, and partly to the clothing of many thousands.",
+    "choices": [
+      {
+        "target_id": 5,
+        "beskrivning": "Finns det några andra fördelar med denna plan?"
+      },
+      {
+        "target_id": 6,
+        "beskrivning": "Hur ser de exakta siffrorna ut?"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "titel": "En oväntad fördel",
+    "description": "There is likewise another great advantage in my scheme, that it will prevent those voluntary abortions, and that horrid practice of women murdering their bastard children, alas! too frequent among us, sacrificing the poor innocent babes, I doubt, more to avoid the expence than the shame, which would move tears and pity in the most savage and inhuman breast.",
+    "choices": [
+      {
+        "target_id": 6,
+        "beskrivning": "Låt oss gå vidare till de exakta beräkningarna."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "titel": "Beräkningen",
+    "description": "The number of souls in this kingdom being usually reckoned one million and a half, of these I calculate there may be about two hundred thousand couple, whose wives are breeders... [subtraherar 30 000 som har råd]... [subtraherar 50 000 för missfall/sjukdom]... There only remain a hundred and twenty thousand children of poor parents annually born. The question therefore is, How this number shall be reared and provided for? which, as I have already said, under the present situation of affairs, is utterly impossible by all the methods hitherto proposed.",
+    "choices": [
+      {
+        "target_id": 7,
+        "beskrivning": "Varför kan de inte bara arbeta?"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "titel": "Omöjligheten i arbete",
+    "description": "For we can neither employ them in handicraft or agriculture; they neither build houses... nor cultivate land: they can very seldom pick up a livelihood by stealing till they arrive at six years old... I am assured by our merchants, that a boy or a girl, before twelve years old, is no saleable commodity... which cannot turn to account either to the parents or kingdom...",
+    "choices": [
+      {
+        "target_id": 8,
+        "beskrivning": "Du har avfärdat alla andra alternativ. Vad är då DITT förslag?"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "titel": "Ett blygsamt förslag",
+    "description": "I shall now therefore humbly propose my own thoughts, which I hope will not be liable to the least objection.",
+    "choices": [
+      {
+        "target_id": 9,
+        "beskrivning": "[Håll andan] Lyssna på förslaget."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "titel": "Ett recept från en bekant",
+    "description": "I have been assured by a very knowing American of my acquaintance in London, that a young healthy child well nursed, is, at a year old, a most delicious nourishing and wholesome food, whether stewed, roasted, baked, or boiled; and I make no doubt that it will equally serve in a fricasee, or a ragoust.",
+    "choices": [
+      {
+        "target_id": 10,
+        "beskrivning": "[Chockad tystnad] ...Vad är den exakta planen?"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "titel": "Planens detaljer",
+    "description": "I do therefore humbly offer it to publick consideration, that of the hundred and twenty thousand children, already computed, twenty thousand may be reserved for breed, whereof only one fourth part to be males... That the remaining hundred thousand may, at a year old, be offered in sale to the persons of quality and fortune... always advising the mother to let them suck plentifully in the last month... A child will make two dishes at an entertainment for friends, and when the family dines alone, the fore or hind quarter will make a reasonable dish...",
+    "choices": [
+      {
+        "target_id": 11,
+        "beskrivning": "Fortsätt med detaljerna..."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "titel": "Vikt och pris",
+    "description": "I have reckoned upon a medium, that a child just born will weigh 12 pounds, and in a solar year, if tolerably nursed, encreaseth to 28 pounds. I grant this food will be somewhat dear, and therefore very proper for landlords, who, as they have already devoured most of the parents, seem to have the best title to the children.",
+    "choices": [
+      {
+        "target_id": 12,
+        "beskrivning": "När kommer denna 'mat' att vara i säsong?"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "titel": "Tillgång och en bieffekt",
+    "description": "Infant’s flesh will be in season throughout the year, but more plentiful in March... for we are told... that fish being a prolifick dyet, there are more children born in Roman Catholick countries about nine months after Lent... therefore, reckoning a year after Lent, the markets will be more glutted... because the number of Popish infants, is at least three to one in this kingdom, and therefore it will have one other collateral advantage, by lessening the number of Papists among us.",
+    "choices": [
+      {
+        "target_id": 13,
+        "beskrivning": "Hur ser ekonomin ut för familjerna?"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "titel": "Ekonomisk kalkyl",
+    "description": "I have already computed the charge of nursing a beggar’s child... to be about two shillings per annum, rags included; and I believe no gentleman would repine to give ten shillings for the carcass of a good fat child... Thus the squire will learn to be a good landlord... the mother will have eight shillings neat profit, and be fit for work till she produces another child.",
+    "choices": [
+      {
+        "target_id": 14,
+        "beskrivning": "Finns det... andra användningsområden?"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "titel": "För de sparsamma",
+    "description": "Those who are more thrifty (as I must confess the times require) may flay the carcass; the skin of which, artificially dressed, will make admirable gloves for ladies, and summer boots for fine gentlemen.",
+    "choices": [
+      {
+        "target_id": 15,
+        "beskrivning": "Hur ska detta organiseras praktiskt?"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "titel": "Logistik i Dublin",
+    "description": "As to our City of Dublin, shambles may be appointed for this purpose, in the most convenient parts of it, and butchers we may be assured will not be wanting; although I rather recommend buying the children alive, and dressing them hot from the knife, as we do roasting pigs.",
+    "choices": [
+      {
+        "target_id": 16,
+        "beskrivning": "Har någon erbjudit ett alternativt förslag?"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "titel": "En väns förfining",
+    "description": "A very worthy person... was lately pleased... to offer a refinement upon my scheme. He said, that many gentlemen of this kingdom, having of late destroyed their deer, he conceived that the want of venison might be well supplied by the bodies of young lads and maidens, not exceeding fourteen years of age, nor under twelve...",
+    "choices": [
+      {
+        "target_id": 17,
+        "beskrivning": "Vad anser du om det förslaget?"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "titel": "Invändningar mot förfiningen",
+    "description": "But with due deference... I cannot be altogether in his sentiments; for as to the males, my American acquaintance assured me... that their flesh was generally tough and lean... and to fatten them would not answer the charge. Then as to the females, it would... be a loss to the publick, because they soon would become breeders themselves: and besides, it is not improbable that some scrupulous people might be apt to censure such a practice... as a little bordering upon cruelty...",
+    "choices": [
+      {
+        "target_id": 18,
+        "beskrivning": "Hur rättfärdigar han ens sin vän?"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "titel": "Ett försvar från Formosa",
+    "description": "But in order to justify my friend, he confessed, that this expedient was put into his head by the famous Psalmanaazor, a native of the island Formosa... who told my friend, that in his country, when any young person happened to be put to death, the executioner sold the carcass to persons of quality, as a prime dainty...",
+    "choices": [
+      {
+        "target_id": 19,
+        "beskrivning": "Fortsätt..."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "titel": "En lokal tillämpning",
+    "description": "Neither indeed can I deny, that if the same use were made of several plump young girls in this town, who without one single groat to their fortunes, cannot stir abroad without a chair, and appear at a playhouse and assemblies in foreign fineries which they never will pay for, the kingdom would not be the worse.",
+    "choices": [
+      {
+        "target_id": 20,
+        "beskrivning": "Men hur är det med de gamla och sjuka?"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "titel": "De gamla och sjuka",
+    "description": "Some persons of a desponding spirit are in great concern about that vast number of poor people, who are aged, diseased, or maimed... But I am not in the least pain upon that matter, because it is very well known, that they are every day dying, and rotting, by cold and famine, and filth, and vermin, as fast as can be reasonably expected... and thus the country and themselves are happily delivered from the evils to come.",
+    "choices": [
+      {
+        "target_id": 21,
+        "beskrivning": "Låt oss återgå till huvudämnet. Sammanfatta fördelarna."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "titel": "Fördelarna är uppenbara",
+    "description": "I have too long digressed, and therefore shall return to my subject. I think the advantages by the proposal which I have made are obvious and many, as well as of the highest importance.",
+    "choices": [
+      {
+        "target_id": 22,
+        "beskrivning": "Fördel 1?"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "titel": "Fördel 1: Minskar antalet papister",
+    "description": "For first, as I have already observed, it would greatly lessen the number of Papists, with whom we are yearly overrun, being the principal breeders of the nation, as well as our most dangerous enemies...",
+    "choices": [
+      {
+        "target_id": 23,
+        "beskrivning": "Fördel 2?"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "titel": "Fördel 2: Något av värde för hyresgäster",
+    "description": "Secondly, The poorer tenants will have something valuable of their own, which by law may be made liable to a distress, and help to pay their landlord’s rent, their corn and cattle being already seized, and money a thing unknown.",
+    "choices": [
+      {
+        "target_id": 24,
+        "beskrivning": "Fördel 3?"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "titel": "Fördel 3: Ökar nationens tillgångar",
+    "description": "Thirdly, Whereas the maintainance of a hundred thousand children... cannot be computed at less than ten shillings a piece per annum, the nation’s stock will be thereby encreased fifty thousand pounds per annum, besides the profit of a new dish... And the money will circulate among our selves...",
+    "choices": [
+      {
+        "target_id": 25,
+        "beskrivning": "Fördel 4?"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "titel": "Fördel 4: Avlastar föräldrarna",
+    "description": "Fourthly, The constant breeders, besides the gain of eight shillings sterling per annum by the sale of their children, will be rid of the charge of maintaining them after the first year.",
+    "choices": [
+      {
+        "target_id": 26,
+        "beskrivning": "Fördel 5?"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "titel": "Fördel 5: Bra för tavernor",
+    "description": "Fifthly, This food would likewise bring great custom to taverns, where the vintners will certainly be so prudent as to procure the best receipts for dressing it to perfection... and a skilful cook... will contrive to make it as expensive as they please.",
+    "choices": [
+      {
+        "target_id": 27,
+        "beskrivning": "Fördel 6?"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "titel": "Fördel 6: Främjar äktenskap",
+    "description": "Sixthly, This would be a great inducement to marriage... It would encrease the care and tenderness of mothers towards their children... We should soon see an honest emulation among the married women... Men would become as fond of their wives... as they are now of their mares in foal... nor offer to beat or kick them... for fear of a miscarriage.",
+    "choices": [
+      {
+        "target_id": 28,
+        "beskrivning": "Finns det ännu fler fördelar?"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "titel": "Ytterligare fördelar (och en festmåltid)",
+    "description": "Many other advantages might be enumerated. For instance, the addition of some thousand carcasses in our exportation of barrel’d beef: the propagation of swine’s flesh... by the great destruction of pigs... which are no way comparable in taste or magnificence to a well grown, fat yearling child, which roasted whole will make a considerable figure at a Lord Mayor’s feast...",
+    "choices": [
+      {
+        "target_id": 29,
+        "beskrivning": "Hur ser efterfrågan ut?"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "titel": "Beräkning av efterfrågan",
+    "description": "Supposing that one thousand families in this city, would be constant customers... I compute that Dublin would take off annually about twenty thousand carcasses; and the rest of the kingdom... the remaining eighty thousand.",
+    "choices": [
+      {
+        "target_id": 30,
+        "beskrivning": "Finns det några invändningar alls?"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "titel": "En möjlig invändning",
+    "description": "I can think of no one objection, that will possibly be raised against this proposal, unless it should be urged, that the number of people will be thereby much lessened in the kingdom. This I freely own, and was indeed one principal design in offering it to the world. I desire the reader will observe, that I calculate my remedy for this one individual Kingdom of Ireland, and for no other...",
+    "choices": [
+      {
+        "target_id": 31,
+        "beskrivning": "Så... inga andra lösningar är möjliga?"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "titel": "Prata inte med mig om andra lösningar",
+    "description": "Therefore let no man talk to me of other expedients: Of taxing our absentees at five shillings a pound: Of using neither clothes, nor houshold furniture, except what is of our own growth and manufacture: Of utterly rejecting the materials and instruments that promote foreign luxury: Of curing the expensiveness of pride, vanity, idleness, and gaming in our women...",
+    "choices": [
+      {
+        "target_id": 32,
+        "beskrivning": "Fler 'lösningar' att avfärda?"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "titel": "Fler 'lösningar' (forts.)",
+    "description": "Of introducing a vein of parsimony, prudence and temperance: Of learning to love our country, wherein we differ even from Laplanders, and the inhabitants of Topinamboo: Of quitting our animosities and factions... Of being a little cautious not to sell our country and consciences for nothing: Of teaching landlords to have at least one degree of mercy towards their tenants.",
+    "choices": [
+      {
+        "target_id": 33,
+        "beskrivning": "Och den sista 'lösningen'?"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "titel": "Den sista 'lösningen'",
+    "description": "Lastly, of putting a spirit of honesty, industry, and skill into our shopkeepers, who, if a resolution could now be taken to buy only our native goods, would immediately unite to cheat and exact upon us in the price, the measure, and the goodness, nor could ever yet be brought to make one fair proposal of just dealing...",
+    "choices": [
+      {
+        "target_id": 34,
+        "beskrivning": "Så, vad är din poäng med att avfärda dessa?"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "titel": "Upprepningen",
+    "description": "Therefore I repeat, let no man talk to me of these and the like expedients, till he hath at least some glympse of hope, that there will ever be some hearty and sincere attempt to put them into practice.",
+    "choices": [
+      {
+        "target_id": 35,
+        "beskrivning": "Varför är då ditt förslag bättre?"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "titel": "Därför mitt förslag",
+    "description": "But, as to myself, having been wearied out for many years with offering vain, idle, visionary thoughts... I fortunately fell upon this proposal, which, as it is wholly new, so it hath something solid and real, of no expence and little trouble, full in our own power, and whereby we can incur no danger in disobliging England. For this kind of commodity will not bear exportation...",
+    "choices": [
+      {
+        "target_id": 36,
+        "beskrivning": "Är du helt fast besluten om detta?"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "titel": "En öppenhet för alternativ",
+    "description": "After all, I am not so violently bent upon my own opinion, as to reject any offer, proposed by wise men, which shall be found equally innocent, cheap, easy, and effectual. But before something of that kind shall be advanced... I desire the author or authors will be pleased maturely to consider two points.",
+    "choices": [
+      {
+        "target_id": 37,
+        "beskrivning": "Vilka två poäng?"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "titel": "En utmaning till kritikerna",
+    "description": "First, As things now stand, how they will be able to find food and raiment for a hundred thousand useless mouths and backs. And secondly, There being a round million of creatures in humane figure... whose whole subsistence put into a common stock, would leave them in debt two million of pounds sterling... I desire those politicians who dislike my overture... that they will first ask the parents of these mortals, whether they would not at this day think it a great happiness to have been sold for food at a year old...",
+    "choices": [
+      {
+        "target_id": 38,
+        "beskrivning": "Läs den sista avslutningen."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "titel": "Ett uppriktigt hjärta",
+    "description": "I profess in the sincerity of my heart, that I have not the least personal interest in endeavouring to promote this necessary work, having no other motive than the publick good of my country... I have no children, by which I can propose to get a single penny; the youngest being nine years old, and my wife past child-bearing.",
+    "choices": [
+      {
+        "target_id": 39,
+        "beskrivning": "[SLUT]"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "titel": "Slut",
+    "description": "Du har läst 'A Modest Proposal'. Satirens kraft ligger i att tvinga fram en reaktion genom att presentera det absurda som rationellt.",
+    "choices": []
+  }
+]
