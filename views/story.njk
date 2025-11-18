@@ -3,5 +3,10 @@
 {% block content %}
     <h1>{{ title }}</h1>
     <p>Spelets regler och information.</p>
-    <p><a href="/story/0.1">Börja</a></p>
+    {% if previousGame %}
+        <p><a href="/story/{{ history[history.length - 1] }}">Fortsätt ditt tidigare spel</a></p>
+    {% else %}
+        <p>Du har inget tidigare spel att fortsätta.</p>
+        <p><a href="/story/0.1">Börja</a></p>
+    {% endif %}
 {% endblock %}

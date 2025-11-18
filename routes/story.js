@@ -9,9 +9,13 @@ const findPage = (id) => {
 }
 
 router.get("/", (req, res) => {
+    const previousGame = false
+    if (req.session.history) {
+        previousGame = true
+    }
     res.render("story.njk", {
-        title: "Är det en början eller fortsättning?"
-
+        title: "Är det en början eller fortsättning?",
+        previousGame: previousGame
     })
 })
 
